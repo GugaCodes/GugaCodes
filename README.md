@@ -8,6 +8,7 @@ Tenho grande interesse por tecnologia e programação e gosto de aprender na pr�
 
 Também tenho interesse por automobilismo e simulação, unindo tecnologia e paixão por corridas em projetos e experiências relacionadas a esse universo. 🚗💻
 
+
 <a href="https://github.com/GugaCodes?tab=followers">
         <img 
             alt="Seguidores" 
@@ -16,8 +17,9 @@ Também tenho interesse por automobilismo e simulação, unindo tecnologia e pai
         />
     </a>
 
-### 🤖 Linguagens e Tecnologias
+---
 
+### 🤖 Linguagens e Tecnologias
 
 
 <img 
